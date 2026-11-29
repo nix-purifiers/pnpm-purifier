@@ -2,8 +2,7 @@
 
 pnpm-purifier keeps pnpm's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 pnpm reads every package through a registry on the loopback interface that
 pnpm-purifier runs. During the lock run the registry forwards each request
